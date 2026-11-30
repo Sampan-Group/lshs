@@ -99,7 +99,7 @@ export default function BrochureModal() {
     defaultValues: { name: "", phone: "", email: "" },
   });
 
-  // Reset form completely when modal type changes or closes
+  /// Reset form completely when modal type changes or closes
   useEffect(() => {
     if (modalType) {
       reset();
