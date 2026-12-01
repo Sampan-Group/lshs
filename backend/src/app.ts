@@ -43,8 +43,7 @@ const errorHandler: ErrorRequestHandler = (err, _req, res, _next) => {
 const app: Application = express()
 const frontendOrigin = process.env.FRONTEND_URL || 'http://localhost:3000'
 
-app.use(
-  cors({
+const browserCors = cors({
     origin: (origin, callback) => {
       const localDevOrigin = process.env.NODE_ENV !== 'production'
         && !!origin
@@ -58,8 +57,17 @@ app.use(
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization', 'Cookie'],
-  })
-)
+})
+
+app.use((req, res, next) => {
+  // Gateway redirects and IPN posts can carry an Origin header from SSLCommerz.
+  // These callbacks validate payment with the gateway before marking it paid.
+  if (req.path.startsWith('/api/payments/callback/')) {
+    next()
+    return
+  }
+  browserCors(req, res, next)
+})
 
 app.use(cookieParser())
 
