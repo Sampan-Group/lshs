@@ -13,7 +13,7 @@
         "Up to 12 months typical study duration"
       ],
       "cta_buttons": [
-        "Enrol Now",
+        "Enroll Now",
         "Download Course Guide",
         "Speak to an Advisor"
       ]
@@ -26,7 +26,7 @@
         "discount": "25% Early Bird Discount Available",
         "counter_text": "Use the counter for 7 days, rotated weekly",
         "contact_text": "We'll contact you to discuss your enquiry, help you choose the right course, and let you know of any special offers.",
-        "cta": "Enrol Now",
+        "cta": "Enroll Now",
         "timer": {
           "duration_days": 7,
           "rotation": "weekly",
@@ -137,7 +137,7 @@
     "closing_cta": {
       "headline": "Ready to Start Your Level 2 Certificate?",
       "body": "Speak to our admissions team to get started and receive a personalised study plan.",
-      "cta_buttons": ["Enrol Now", "Speak to an Advisor"]
+      "cta_buttons": ["Enroll Now", "Speak to an Advisor"]
     }
   },
   {
@@ -154,7 +154,7 @@
         "Up to 12 months typical study duration"
       ],
       "cta_buttons": [
-        "Enrol Now",
+        "Enroll Now",
         "Download Course Guide",
         "Speak to an Advisor"
       ]
@@ -167,7 +167,7 @@
         "discount": "25% Early Bird Discount Available",
         "counter_text": "Use the counter for 7 days, rotated weekly",
         "contact_text": "We'll contact you to discuss your enquiry, help you choose the right course, and let you know of any special offers.",
-        "cta": "Enrol Now",
+        "cta": "Enroll Now",
         "timer": {
           "duration_days": 7,
           "rotation": "weekly",
@@ -286,7 +286,7 @@
     "closing_cta": {
       "headline": "Ready to Start Your Level 3 Advanced Certificate?",
       "body": "Speak to our admissions team to confirm your elective choice and get a personalised study plan.",
-      "cta_buttons": ["Enrol Now", "Speak to an Advisor"]
+      "cta_buttons": ["Enroll Now", "Speak to an Advisor"]
     }
   },
   {
@@ -303,7 +303,7 @@
         "12–18 months typical study duration"
       ],
       "cta_buttons": [
-        "Enrol Now",
+        "Enroll Now",
         "Download Course Guide",
         "Speak to an Advisor"
       ]
@@ -316,7 +316,7 @@
         "discount": "25% Early Bird Discount Available",
         "counter_text": "Use the counter for 7 days, which will be rotated every week",
         "contact_text": "We'll contact you to discuss your enquiry, help you choose the right course, and let you know of any special offers.",
-        "cta": "Enrol Now",
+        "cta": "Enroll Now",
         "timer": {
           "duration_days": 7,
           "rotation": "weekly",
@@ -448,7 +448,7 @@
     "closing_cta": {
       "headline": "Ready to Start Your Level 4 Diploma?",
       "body": "Speak to our admissions team to confirm your entry route and get a personalised study plan.",
-      "cta_buttons": ["Enrol Now", "Speak to an Advisor"]
+      "cta_buttons": ["Enroll Now", "Speak to an Advisor"]
     }
   },
   {
@@ -465,7 +465,7 @@
         "12–14 months typical study duration"
       ],
       "cta_buttons": [
-        "Enrol Now",
+        "Enroll Now",
         "Download Course Guide",
         "Speak to an Advisor"
       ]
@@ -478,7 +478,7 @@
         "discount": "25% Early Bird Discount Available",
         "counter_text": "Use the counter for 7 days, rotated weekly",
         "contact_text": "We'll contact you to discuss your enquiry, help you choose the right course, and let you know of any special offers.",
-        "cta": "Enrol Now",
+        "cta": "Enroll Now",
         "timer": {
           "duration_days": 7,
           "rotation": "weekly",
@@ -632,7 +632,7 @@
     "closing_cta": {
       "headline": "Ready to Start Your Level 5 Advanced Diploma?",
       "body": "Speak to our admissions team to confirm your entry route, choose your electives, and get a personalised study plan.",
-      "cta_buttons": ["Enrol Now", "Speak to an Advisor"]
+      "cta_buttons": ["Enroll Now", "Speak to an Advisor"]
     }
   },
   {
@@ -649,7 +649,7 @@
         "12–18 months typical study duration"
       ],
       "cta_buttons": [
-        "Enrol Now",
+        "Enroll Now",
         "Download Course Guide",
         "Speak to an Advisor"
       ]
@@ -662,7 +662,7 @@
         "discount": "25% Early Bird Discount Available",
         "counter_text": "Use the counter for 7 days, rotated weekly",
         "contact_text": "We'll contact you to discuss your enquiry, help you choose the right course, and let you know of any special offers.",
-        "cta": "Enrol Now",
+        "cta": "Enroll Now",
         "timer": {
           "duration_days": 7,
           "rotation": "weekly",
@@ -809,7 +809,7 @@
     "closing_cta": {
       "headline": "Ready to Start Your Level 6 Professional Diploma?",
       "body": "Speak to our admissions team to confirm your entry route, choose your electives, and get a personalised study plan toward MCIPS Chartered status.",
-      "cta_buttons": ["Enrol Now", "Speak to an Advisor"]
+      "cta_buttons": ["Enroll Now", "Speak to an Advisor"]
     }
   }
 ]
