@@ -242,7 +242,7 @@ export default function ContactUsPage() {
 
           <p className="hero-desc text-base md:text-lg text-white/50 max-w-2xl mx-auto leading-relaxed font-light">
             Ready to start your CIPS journey, or have a question before you
-            enrol? We&apos;d love to hear from you.
+            enroll? We&apos;d love to hear from you.
           </p>
         </div>
       </section>
