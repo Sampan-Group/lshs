@@ -41,7 +41,7 @@ const MODAL_CONFIG = {
     downloadCardTitle: "CIPS Course Brochure",
     downloadCardSubtitle: "PDF • Course Information • Syllabus • Fees",
     fileName: "Course_Brochure_LSHS.pdf",
-    filePath: "/brochure/Course Brochure LSHS.pdf",
+    filePath: "/brochure/Course_Brochure_LSHS.pdf",
     apiEndpoint: "/api/brochure",
   },
   price: {
