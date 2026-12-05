@@ -60,7 +60,7 @@ const MODAL_CONFIG = {
     downloadCardTitle: "CIPS Course Fees",
     downloadCardSubtitle: "PDF • Fee Structure • Discounts",
     fileName: "LSHS_CIPS_Prices.pdf",
-    filePath: "/brochure/LSHS_CIPS_Prices.pdf",
+    filePath: "/brochure/LSHS_CIPS_Course_Fees_All_Levels_Final.pdf",
     apiEndpoint: "/api/brochure",
   },
   discount: {
