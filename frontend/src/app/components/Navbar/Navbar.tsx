@@ -72,7 +72,7 @@ const badgeStyles: Record<string, string> = {
 // ─── Quick Links Config (Mobile) ──────────────────
 const quickActions = [
   { label: "Brochure", icon: FileText, modal: "brochure" as const },
-  { label: "Course Prices", icon: CreditCard, modal: "price" as const },
+  { label: "Course Fees", icon: CreditCard, modal: "price" as const },
   { label: "Get 25% OFF", icon: Tag, modal: "discount" as const },
 ];
 

@@ -45,8 +45,8 @@ const MODAL_CONFIG = {
     apiEndpoint: "/api/brochure",
   },
   price: {
-    badge: "Course Prices",
-    title: "GET COURSE PRICES",
+    badge: "Course Fees",
+    title: "GET Course Fees",
     subtitle: "Detailed Fee Structure",
     description:
       "Submit your details to receive the complete fee structure, installment options, and current discounts for our CIPS qualifications.",
@@ -57,7 +57,7 @@ const MODAL_CONFIG = {
     successTitle: "Price List Is Ready!",
     successDesc:
       "Thank you for your interest. The detailed course price list is now available to download.",
-    downloadCardTitle: "CIPS Course Prices",
+    downloadCardTitle: "CIPS Course Fees",
     downloadCardSubtitle: "PDF • Fee Structure • Discounts",
     fileName: "LSHS_CIPS_Prices.pdf",
     filePath: "/brochure/LSHS_CIPS_Prices.pdf",
