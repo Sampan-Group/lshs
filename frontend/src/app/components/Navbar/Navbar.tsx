@@ -426,7 +426,7 @@ export default function Navbar() {
                 className="flex cursor-pointer items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-bold tracking-[0.05em] uppercase transition-all duration-300 hover:scale-105 bg-[#f4d210] text-slate-900 shadow-sm"
               >
                 <CreditCard className="w-3.5 h-3.5" strokeWidth={2} /> Course
-                Prices
+                Fees
               </button>
 
               <div className="hidden xl:flex items-center gap-4 text-white/80 border-l border-white/15 pl-4 ml-1">
