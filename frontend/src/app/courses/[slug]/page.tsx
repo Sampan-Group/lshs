@@ -538,7 +538,7 @@ export default function CourseDetailsPage() {
               {course.hero.cta_buttons[1]}
             </button>
             <Link
-              href={'/contact'}
+              href={"/contact"}
               className="group inline-flex items-center gap-3 px-8 py-4 text-white rounded-md text-sm font-bold uppercase tracking-wider transition-all hover:brightness-110 bg-secondary"
             >
               {course.hero.cta_buttons[2]}
@@ -830,13 +830,13 @@ export default function CourseDetailsPage() {
               );
             })}
           </div>
-
+          {/* 
           <div className="mt-12 text-center">
             <button className="inline-flex items-center gap-2 px-8 py-4 bg-white/60 backdrop-blur-md border border-slate-200 text-slate-900 rounded-md text-sm font-bold uppercase tracking-wider hover:bg-white transition-all shadow-sm">
               {course.how_youll_study.cta}
               <ArrowRight size={14} />
             </button>
-          </div>
+          </div> */}
         </div>
       </section>
 
