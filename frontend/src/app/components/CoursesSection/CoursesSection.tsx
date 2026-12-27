@@ -5,6 +5,7 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowRight, BookOpen, ChevronRight } from "lucide-react";
+import { isCoursePubliclyListed } from "@/lib/course-availability";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -49,7 +50,7 @@ const courses = [
     badge: "MCIPS",
     dark: true, // Dark Navy Background
   },
-];
+].filter((course) => isCoursePubliclyListed(course.href));
 
 export default function CoursesSection() {
   const sectionRef = useRef<HTMLElement>(null);

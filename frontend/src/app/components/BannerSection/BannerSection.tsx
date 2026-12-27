@@ -159,7 +159,8 @@ export default function BannerSection() {
           loop
           muted
           playsInline
-          poster="/port.avif"
+          preload="metadata"
+          poster="/hero/port.avif"
         >
           <source src="/hero/banner.mp4" type="video/mp4" />
         </video>
