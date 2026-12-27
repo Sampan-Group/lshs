@@ -34,12 +34,12 @@ export default function LayoutProvider({ children }: LayoutProviderProps) {
             </>
           )}
 
-          <main className="flex-1">{children}</main>
+          <div className="flex-1">{children}</div>
 
           {/* Conditionally render ContactSection and Footer */}
           {!isDashboardRoute && (
             <>
-              <ContactSection />
+              {pathname !== "/alumni" && <ContactSection />}
               <Footer />
             </>
           )}

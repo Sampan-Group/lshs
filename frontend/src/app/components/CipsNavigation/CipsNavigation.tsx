@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { isCoursePubliclyListed } from "@/lib/course-availability";
 
 const courses: {
   title: string;
@@ -41,7 +42,7 @@ const courses: {
     href: "/courses",
     accent: true,
   },
-];
+].filter((course) => course.accent || isCoursePubliclyListed(course.href));
 
 export default function CipsNavigation() {
   const sectionRef = useRef<HTMLElement>(null);
