@@ -35,7 +35,7 @@ const socials = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/lshs.co.uk//",
+    href: "https://www.instagram.com/lshs.co.uk/",
     icon: FaInstagram,
   },
   {
@@ -166,9 +166,9 @@ export default function Footer() {
 
             {/* ── Column 2: Useful Links ── */}
             <div className="footer-col lg:col-span-2" style={{ opacity: 0 }}>
-              <h4 className="text-sm font-bold tracking-[0.15em] uppercase text-white/90 mb-6 pb-3 border-b border-white/10">
+              <h2 className="text-sm font-bold tracking-[0.15em] uppercase text-white/90 mb-6 pb-3 border-b border-white/10">
                 Useful Links
-              </h4>
+              </h2>
               <ul className="space-y-4">
                 {usefulLinks.map((link) => (
                   <li key={link.href}>
@@ -198,9 +198,9 @@ export default function Footer() {
 
             {/* ── Column 3: Social ── */}
             <div className="footer-col lg:col-span-2" style={{ opacity: 0 }}>
-              <h4 className="text-sm font-bold tracking-[0.15em] uppercase text-white/90 mb-6 pb-3 border-b border-white/10">
+              <h2 className="text-sm font-bold tracking-[0.15em] uppercase text-white/90 mb-6 pb-3 border-b border-white/10">
                 Connect
-              </h4>
+              </h2>
               <ul className="space-y-4">
                 {socials.map((s) => {
                   const Icon = s.icon;
@@ -208,6 +208,8 @@ export default function Footer() {
                     <li key={s.label}>
                       <a
                         href={s.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         aria-label={s.label}
                         className="group inline-flex items-center gap-3 text-sm font-normal text-white/60 hover:text-white transition-colors duration-200"
                       >
@@ -224,9 +226,9 @@ export default function Footer() {
 
             {/* ── Column 4: Integrity & CTA ── */}
             <div className="footer-col lg:col-span-3" style={{ opacity: 0 }}>
-              <h4 className="text-sm font-bold tracking-[0.15em] uppercase text-white/90 mb-6 pb-3 border-b border-white/10">
+              <h2 className="text-sm font-bold tracking-[0.15em] uppercase text-white/90 mb-6 pb-3 border-b border-white/10">
                 Integrity
-              </h4>
+              </h2>
 
               <div className="space-y-4 bg-white/[0.02] border border-white/10 rounded-xl p-5 mb-5">
                 {integrityInfo.map((info) => (
@@ -242,9 +244,9 @@ export default function Footer() {
               </div>
 
               {/* CTA Button Underneath Integrity */}
-              <h4 className="text-lg font-bold text-white mb-4">
+              <h3 className="text-lg font-bold text-white mb-4">
                 Book Free Consultation
-              </h4>
+              </h3>
               <Link
                 href="https://forms.gle/kHkicZ6TaHQRoMck6"
                 target="_blank"
