@@ -17,6 +17,7 @@ All public routes preserve their exact path structure during migration from `htt
 | --- | --- | --- | --- |
 | `https://cips.lshs.co.uk/` | `https://lshs.co.uk/` | 301 | Primary homepage |
 | `https://cips.lshs.co.uk/courses` | `https://lshs.co.uk/courses` | 301 | CIPS courses overview |
+| `https://cips.lshs.co.uk/brochure` | `https://lshs.co.uk/brochure` | 301 | Dedicated brochure download page |
 | `https://cips.lshs.co.uk/courses/level-4-certificate` | `https://lshs.co.uk/courses/level-4-certificate` | 301 | Flagship CIPS Level 4 Diploma |
 | `https://cips.lshs.co.uk/courses/level-2-certificate` | `https://lshs.co.uk/courses/level-2-certificate` | 301 | Course detail route |
 | `https://cips.lshs.co.uk/courses/level-3-certificate` | `https://lshs.co.uk/courses/level-3-certificate` | 301 | Course detail route |
